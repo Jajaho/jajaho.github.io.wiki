@@ -12,5 +12,5 @@ Welcome to the jajaho.github.io wiki!
 
 ## References
 
-[HugoBlox Bootstrap-CSS (Blocks-V1) Docu](https://bootstrap.hugoblox.com/)
+[HugoBlox Bootstrap-CSS (Blocks-V1) Docu](https://bootstrap.hugoblox.com/)  
 [HugoBlox Tailwind-CSS Docu](https://docs.hugoblox.com)
