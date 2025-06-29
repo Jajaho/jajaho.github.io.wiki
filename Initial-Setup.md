@@ -17,7 +17,7 @@
     hugo server
     ```
 
-For more information, see [Installation](https://bootstrap.hugoblox.com/getting-started/install-hugo-extended/).
+For more information, see [Installation](https://docs.hugoblox.com/getting-started/install-hugo/).
 
 ### Content Infrastructure (no longer needed)
 
