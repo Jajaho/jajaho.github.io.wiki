@@ -2,7 +2,7 @@ Welcome to the jajaho.github.io wiki!
 
 ## Topics
 
-[Project Posts](/Project-Posts)  
+[Project Posts](/wiki/Project-Posts)  
 
 [Layouts]()
 - [Shortcodes]()
